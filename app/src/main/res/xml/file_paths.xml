@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Camera photos -->
+    <cache-path
+        name="camera_images"
+        path="/" />
+
+    <!-- Downloaded 3D models -->
+    <files-path
+        name="ar_models"
+        path="ar_models/" />
+
+    <!-- General internal storage -->
+    <files-path
+        name="files"
+        path="/" />
+
+    <!-- External storage (if needed) -->
+    <external-files-path
+        name="external_files"
+        path="/" />
+</paths>

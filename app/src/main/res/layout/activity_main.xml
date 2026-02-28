@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center"
+    android:background="#F5F5F5">
+
+    <!-- App Logo/Icon -->
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@mipmap/ic_launcher"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Status Text -->
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Initializing AR..."
+        android:textSize="16sp"
+        android:textColor="#212121"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="#FFFFFF"
+        android:elevation="2dp"
+        android:layout_marginBottom="24dp" />
+
+    <!-- ✅ NEW - Upload Product Button -->
+    <Button
+        android:id="@+id/btnUploadProduct"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="📤 UPLOAD NEW PRODUCT"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:cornerRadius="12dp"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="#FF6F00" />
+
+    <!-- Hand Tracking Button -->
+    <Button
+        android:id="@+id/btnHandTracking"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="🖐️ VIEW ON YOUR HAND"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:cornerRadius="12dp"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="#4CAF50" />
+
+    <!-- Surface AR Button -->
+    <Button
+        android:id="@+id/btnStartAR"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="📱 VIEW ON SURFACE"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:cornerRadius="12dp"
+        android:backgroundTint="#2196F3" />
+
+    <!-- App Info Footer -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="AR Watch Demo v1.0\nPowered by Meshy.ai"
+        android:textSize="12sp"
+        android:textColor="#757575"
+        android:gravity="center"
+        android:layout_marginTop="32dp" />
+
+</LinearLayout>
